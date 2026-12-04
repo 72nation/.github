@@ -9,7 +9,7 @@
 
 **We solve the problems the world has learned to accept.**
 
-Established in Israel, built for anywhere · [72nation.com](https://72nation.com)
+72Nation LLC, a Delaware limited liability company (USA) · [72nation.com](https://72nation.com)
 
 </div>
 

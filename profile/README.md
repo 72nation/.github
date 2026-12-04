@@ -2,7 +2,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="images/72nation-lockup-on-dark.png">
-  <img src="images/72nation-lockup-ink.png" alt="72 Nation" width="360">
+  <img src="images/72nation-lockup-ink.png" alt="72Nation LLC" width="360">
 </picture>
 
 ### One system. One network. One world.
